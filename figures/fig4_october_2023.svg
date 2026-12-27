@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 272" width="680" height="272" role="img">
+  <style>
+    text { font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+  </style>
+  <rect x="385.4" y="22.0" width="54.7" height="202.0" fill="#FBF0EE"/>
+  <line x1="48.0" y1="215.4" x2="656.0" y2="215.4" stroke="#E6E3DC" stroke-width="0.8"/>
+  <text x="40.0" y="218.9" font-size="9.6" font-weight="400" fill="#5A5F6D" text-anchor="end">1,700</text>
+  <line x1="48.0" y1="172.4" x2="656.0" y2="172.4" stroke="#E6E3DC" stroke-width="0.8"/>
+  <text x="40.0" y="175.9" font-size="9.6" font-weight="400" fill="#5A5F6D" text-anchor="end">1,750</text>
+  <line x1="48.0" y1="129.4" x2="656.0" y2="129.4" stroke="#E6E3DC" stroke-width="0.8"/>
+  <text x="40.0" y="132.9" font-size="9.6" font-weight="400" fill="#5A5F6D" text-anchor="end">1,800</text>
+  <line x1="48.0" y1="86.5" x2="656.0" y2="86.5" stroke="#E6E3DC" stroke-width="0.8"/>
+  <text x="40.0" y="90.0" font-size="9.6" font-weight="400" fill="#5A5F6D" text-anchor="end">1,850</text>
+  <line x1="48.0" y1="43.5" x2="656.0" y2="43.5" stroke="#E6E3DC" stroke-width="0.8"/>
+  <text x="40.0" y="47.0" font-size="9.6" font-weight="400" fill="#5A5F6D" text-anchor="end">1,900</text>
+  <line x1="48.0" y1="224.0" x2="656.0" y2="224.0" stroke="#C8C4BA" stroke-width="1"/>
+  <line x1="230.4" y1="78.7" x2="473.6" y2="175.1" stroke="#9A9EA8" stroke-width="1.3" stroke-dasharray="2.5,3.5"/>
+  <path d="M48.0,40.6 L108.8,55.0 L169.6,73.7 L230.4,78.7" fill="none" stroke="#1D254F" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="48.0" cy="40.6" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="108.8" cy="55.0" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="169.6" cy="73.7" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="230.4" cy="78.7" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <path d="M473.6,175.1 L534.4,153.7 L595.2,175.6 L656.0,182.3" fill="none" stroke="#1D254F" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="473.6" cy="175.1" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="534.4" cy="153.7" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="595.2" cy="175.6" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <circle cx="656.0" cy="182.3" r="4.0" fill="#FFFFFF" stroke="#1D254F" stroke-width="2.0"/>
+  <text x="55.0" y="34.6" font-size="9.2" font-weight="600" fill="#1D254F" text-anchor="start">1,903</text>
+  <text x="234.4" y="68.7" font-size="9.4" font-weight="600" fill="#1D254F" text-anchor="start">Thu close: 1,859</text>
+  <text x="480.6" y="191.1" font-size="9.2" font-weight="600" fill="#1D254F" text-anchor="start">Mon: 1,747</text>
+  <text x="336.0" y="144.9" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="end" font-style="italic">Daily series skips Sunday</text>
+  <path d="M412.8,179.5 L419.0,185.7 L412.8,191.9 L406.6,185.7 Z" fill="#B5322A" stroke="#FFFFFF" stroke-width="1.2"/>
+  <line x1="416.8" y1="179.7" x2="470.4" y2="89.0" stroke="#B5322A" stroke-width="1.0"/>
+  <line x1="458.4" y1="48.0" x2="482.4" y2="48.0" stroke="#B5322A" stroke-width="2.0"/>
+  <text x="458.4" y="60.0" font-size="10.6" font-weight="700" fill="#B5322A" text-anchor="start">Sunday, Oct 8: 1,734.55</text>
+  <text x="458.4" y="73.0" font-size="9.4" font-weight="500" fill="#11131A" text-anchor="start">Short-window weekly bar close</text>
+  <text x="458.4" y="85.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="start">(no row in daily series)</text>
+  <text x="48.0" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Mon</text>
+  <text x="48.0" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">02 Oct</text>
+  <text x="108.8" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Tue</text>
+  <text x="108.8" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">03 Oct</text>
+  <text x="169.6" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Wed</text>
+  <text x="169.6" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">04 Oct</text>
+  <text x="230.4" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Thu</text>
+  <text x="230.4" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">05 Oct</text>
+  <text x="291.2" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Fri</text>
+  <text x="291.2" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">06 Oct</text>
+  <text x="291.2" y="262.0" font-size="8.4" font-weight="400" fill="#8A8F9D" text-anchor="middle">(null)</text>
+  <text x="352.0" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Sat</text>
+  <text x="352.0" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">07 Oct</text>
+  <text x="412.8" y="239.0" font-size="9.2" font-weight="700" fill="#B5322A" text-anchor="middle">Sun</text>
+  <text x="412.8" y="251.0" font-size="9.0" font-weight="700" fill="#B5322A" text-anchor="middle">08 Oct</text>
+  <text x="473.6" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Mon</text>
+  <text x="473.6" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">09 Oct</text>
+  <text x="534.4" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Tue</text>
+  <text x="534.4" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">10 Oct</text>
+  <text x="595.2" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Wed</text>
+  <text x="595.2" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">11 Oct</text>
+  <text x="656.0" y="239.0" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="middle">Thu</text>
+  <text x="656.0" y="251.0" font-size="9.0" font-weight="400" fill="#5A5F6D" text-anchor="middle">12 Oct</text>
+</svg>

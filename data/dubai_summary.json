@@ -1,0 +1,22 @@
+{
+ "dubai_stocks": 56,
+ "volatility_error_yahoo_as_downloaded": {
+  "median": 9.23,
+  "mean": 6.41,
+  "min": -41.79,
+  "max": 82.01,
+  "share_higher_pct": 76.8
+ },
+ "volatility_error_yahoo_restricted_to_official_dates": {
+  "median": 12.41,
+  "mean": 13.86,
+  "min": -42.09,
+  "max": 87.82,
+  "share_higher_pct": 94.6
+ },
+ "monday_mean_abs_return_official": 1.6747,
+ "monday_mean_abs_return_yahoo": 1.8841,
+ "monday_mean_abs_return_yahoo_cleaned": 2.1236,
+ "monday_change_yahoo_pct": 12.5,
+ "monday_change_yahoo_cleaned_pct": 26.8
+}

@@ -1,0 +1,13 @@
+# Raw downloads (not redistributed per Yahoo Finance / exchange terms)
+data/raw/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

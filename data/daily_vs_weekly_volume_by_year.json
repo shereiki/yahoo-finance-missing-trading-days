@@ -1,0 +1,845 @@
+{
+ "^TA125.TA": {
+  "2011": {
+   "daily_sum": 23625157900,
+   "weekly_sum": 24557621300,
+   "weekly_excess_pct": 3.95
+  },
+  "2012": {
+   "daily_sum": 40208964700,
+   "weekly_sum": 39766279900,
+   "weekly_excess_pct": -1.1
+  },
+  "2013": {
+   "daily_sum": 28327992200,
+   "weekly_sum": 28132379600,
+   "weekly_excess_pct": -0.69
+  },
+  "2014": {
+   "daily_sum": 17278739100,
+   "weekly_sum": 17139504200,
+   "weekly_excess_pct": -0.81
+  },
+  "2015": {
+   "daily_sum": 20082551000,
+   "weekly_sum": 20082551000,
+   "weekly_excess_pct": 0.0
+  },
+  "2016": {
+   "daily_sum": 17530639500,
+   "weekly_sum": 17932772200,
+   "weekly_excess_pct": 2.29
+  },
+  "2017": {
+   "daily_sum": 13974902700,
+   "weekly_sum": 13888069200,
+   "weekly_excess_pct": -0.62
+  },
+  "2018": {
+   "daily_sum": 13009029400,
+   "weekly_sum": 13521519200,
+   "weekly_excess_pct": 3.94
+  },
+  "2019": {
+   "daily_sum": 13478161000,
+   "weekly_sum": 14786610700,
+   "weekly_excess_pct": 9.71
+  },
+  "2020": {
+   "daily_sum": 19358401100,
+   "weekly_sum": 21718808600,
+   "weekly_excess_pct": 12.19
+  },
+  "2021": {
+   "daily_sum": 13663104300,
+   "weekly_sum": 15217544700,
+   "weekly_excess_pct": 11.38
+  },
+  "2022": {
+   "daily_sum": 15278029500,
+   "weekly_sum": 17133059700,
+   "weekly_excess_pct": 12.14
+  },
+  "2023": {
+   "daily_sum": 13936622000,
+   "weekly_sum": 15399756800,
+   "weekly_excess_pct": 10.5
+  },
+  "2024": {
+   "daily_sum": 11889789800,
+   "weekly_sum": 13063362500,
+   "weekly_excess_pct": 9.87
+  },
+  "2025": {
+   "daily_sum": 13659380200,
+   "weekly_sum": 14772771500,
+   "weekly_excess_pct": 8.15
+  },
+  "2026": {
+   "daily_sum": 18354444500,
+   "weekly_sum": 18311919600,
+   "weekly_excess_pct": -0.23
+  }
+ },
+ "TEVA.TA": {
+  "2005": {
+   "daily_sum": 103127800,
+   "weekly_sum": 121869900,
+   "weekly_excess_pct": 18.17
+  },
+  "2006": {
+   "daily_sum": 123081200,
+   "weekly_sum": 142815600,
+   "weekly_excess_pct": 16.03
+  },
+  "2007": {
+   "daily_sum": 140958075,
+   "weekly_sum": 161643720,
+   "weekly_excess_pct": 14.68
+  },
+  "2008": {
+   "daily_sum": 153765662,
+   "weekly_sum": 172082050,
+   "weekly_excess_pct": 11.91
+  },
+  "2009": {
+   "daily_sum": 99700617,
+   "weekly_sum": 115511975,
+   "weekly_excess_pct": 15.86
+  },
+  "2010": {
+   "daily_sum": 160519307,
+   "weekly_sum": 182726394,
+   "weekly_excess_pct": 13.83
+  },
+  "2011": {
+   "daily_sum": 117972760,
+   "weekly_sum": 135179576,
+   "weekly_excess_pct": 14.59
+  },
+  "2012": {
+   "daily_sum": 84385916,
+   "weekly_sum": 94315212,
+   "weekly_excess_pct": 11.77
+  },
+  "2013": {
+   "daily_sum": 101829039,
+   "weekly_sum": 113033803,
+   "weekly_excess_pct": 11.0
+  },
+  "2014": {
+   "daily_sum": 101495091,
+   "weekly_sum": 111170581,
+   "weekly_excess_pct": 9.53
+  },
+  "2015": {
+   "daily_sum": 106489831,
+   "weekly_sum": 115491291,
+   "weekly_excess_pct": 8.45
+  },
+  "2016": {
+   "daily_sum": 132075434,
+   "weekly_sum": 141001181,
+   "weekly_excess_pct": 6.76
+  },
+  "2017": {
+   "daily_sum": 207290961,
+   "weekly_sum": 231125201,
+   "weekly_excess_pct": 11.5
+  },
+  "2018": {
+   "daily_sum": 176576408,
+   "weekly_sum": 193694159,
+   "weekly_excess_pct": 9.69
+  },
+  "2019": {
+   "daily_sum": 357800614,
+   "weekly_sum": 376409394,
+   "weekly_excess_pct": 5.2
+  },
+  "2020": {
+   "daily_sum": 329728367,
+   "weekly_sum": 358703513,
+   "weekly_excess_pct": 8.79
+  },
+  "2021": {
+   "daily_sum": 292068270,
+   "weekly_sum": 316743942,
+   "weekly_excess_pct": 8.45
+  },
+  "2022": {
+   "daily_sum": 464682296,
+   "weekly_sum": 496343763,
+   "weekly_excess_pct": 6.81
+  },
+  "2023": {
+   "daily_sum": 368739036,
+   "weekly_sum": 396929678,
+   "weekly_excess_pct": 7.65
+  },
+  "2024": {
+   "daily_sum": 279929046,
+   "weekly_sum": 307020261,
+   "weekly_excess_pct": 9.68
+  },
+  "2025": {
+   "daily_sum": 387698814,
+   "weekly_sum": 419511829,
+   "weekly_excess_pct": 8.21
+  },
+  "2026": {
+   "daily_sum": 311083519,
+   "weekly_sum": 311253685,
+   "weekly_excess_pct": 0.05
+  }
+ },
+ "LUMI.TA": {
+  "2007": {
+   "daily_sum": 2175846,
+   "weekly_sum": 17718118,
+   "weekly_excess_pct": 714.31
+  },
+  "2008": {
+   "daily_sum": 1490474372,
+   "weekly_sum": 1762228680,
+   "weekly_excess_pct": 18.23
+  },
+  "2009": {
+   "daily_sum": 1519155543,
+   "weekly_sum": 1798179298,
+   "weekly_excess_pct": 18.37
+  },
+  "2010": {
+   "daily_sum": 995544053,
+   "weekly_sum": 1139324631,
+   "weekly_excess_pct": 14.44
+  },
+  "2011": {
+   "daily_sum": 1006830623,
+   "weekly_sum": 1183822294,
+   "weekly_excess_pct": 17.58
+  },
+  "2012": {
+   "daily_sum": 1011212693,
+   "weekly_sum": 1150045549,
+   "weekly_excess_pct": 13.73
+  },
+  "2013": {
+   "daily_sum": 734742134,
+   "weekly_sum": 824632408,
+   "weekly_excess_pct": 12.23
+  },
+  "2014": {
+   "daily_sum": 683622916,
+   "weekly_sum": 751075076,
+   "weekly_excess_pct": 9.87
+  },
+  "2015": {
+   "daily_sum": 774040547,
+   "weekly_sum": 855175769,
+   "weekly_excess_pct": 10.48
+  },
+  "2016": {
+   "daily_sum": 763651065,
+   "weekly_sum": 833295760,
+   "weekly_excess_pct": 9.12
+  },
+  "2017": {
+   "daily_sum": 787631850,
+   "weekly_sum": 867368527,
+   "weekly_excess_pct": 10.12
+  },
+  "2018": {
+   "daily_sum": 766574978,
+   "weekly_sum": 833846287,
+   "weekly_excess_pct": 8.78
+  },
+  "2019": {
+   "daily_sum": 663951278,
+   "weekly_sum": 708161391,
+   "weekly_excess_pct": 6.66
+  },
+  "2020": {
+   "daily_sum": 1029580499,
+   "weekly_sum": 1135305850,
+   "weekly_excess_pct": 10.27
+  },
+  "2021": {
+   "daily_sum": 755725839,
+   "weekly_sum": 821406642,
+   "weekly_excess_pct": 8.69
+  },
+  "2022": {
+   "daily_sum": 750366522,
+   "weekly_sum": 816659522,
+   "weekly_excess_pct": 8.83
+  },
+  "2023": {
+   "daily_sum": 889031229,
+   "weekly_sum": 980639891,
+   "weekly_excess_pct": 10.3
+  },
+  "2024": {
+   "daily_sum": 815518044,
+   "weekly_sum": 915053719,
+   "weekly_excess_pct": 12.21
+  },
+  "2025": {
+   "daily_sum": 801616677,
+   "weekly_sum": 868165192,
+   "weekly_excess_pct": 8.3
+  },
+  "2026": {
+   "daily_sum": 846706235,
+   "weekly_sum": 848976670,
+   "weekly_excess_pct": 0.27
+  }
+ },
+ "EMAAR.AE": {
+  "2010": {
+   "daily_sum": 6285410116,
+   "weekly_sum": 6294495967,
+   "weekly_excess_pct": 0.14
+  },
+  "2011": {
+   "daily_sum": 3129872888,
+   "weekly_sum": 3139642709,
+   "weekly_excess_pct": 0.31
+  },
+  "2012": {
+   "daily_sum": 4060745529,
+   "weekly_sum": 4122105932,
+   "weekly_excess_pct": 1.51
+  },
+  "2013": {
+   "daily_sum": 4537505750,
+   "weekly_sum": 4520932029,
+   "weekly_excess_pct": -0.37
+  },
+  "2014": {
+   "daily_sum": 6468502315,
+   "weekly_sum": 6458103277,
+   "weekly_excess_pct": -0.16
+  },
+  "2015": {
+   "daily_sum": 3092738481,
+   "weekly_sum": 3127768952,
+   "weekly_excess_pct": 1.13
+  },
+  "2016": {
+   "daily_sum": 2399005859,
+   "weekly_sum": 2432859576,
+   "weekly_excess_pct": 1.41
+  },
+  "2017": {
+   "daily_sum": 1586547182,
+   "weekly_sum": 1591687441,
+   "weekly_excess_pct": 0.32
+  },
+  "2018": {
+   "daily_sum": 1721152960,
+   "weekly_sum": 1733230857,
+   "weekly_excess_pct": 0.7
+  },
+  "2019": {
+   "daily_sum": 2542205042,
+   "weekly_sum": 2538701341,
+   "weekly_excess_pct": -0.14
+  },
+  "2020": {
+   "daily_sum": 3741449269,
+   "weekly_sum": 3735227537,
+   "weekly_excess_pct": -0.17
+  },
+  "2021": {
+   "daily_sum": 3826473084,
+   "weekly_sum": 3824120620,
+   "weekly_excess_pct": -0.06
+  },
+  "2022": {
+   "daily_sum": 3792111355,
+   "weekly_sum": 4625841354,
+   "weekly_excess_pct": 21.99
+  },
+  "2023": {
+   "daily_sum": 2888498098,
+   "weekly_sum": 3460364371,
+   "weekly_excess_pct": 19.8
+  },
+  "2024": {
+   "daily_sum": 2231588531,
+   "weekly_sum": 2764217119,
+   "weekly_excess_pct": 23.87
+  },
+  "2025": {
+   "daily_sum": 2683258140,
+   "weekly_sum": 3309576401,
+   "weekly_excess_pct": 23.34
+  },
+  "2026": {
+   "daily_sum": 4880947763,
+   "weekly_sum": 5875254698,
+   "weekly_excess_pct": 20.37
+  }
+ },
+ "DIB.AE": {
+  "2010": {
+   "daily_sum": 1289860602,
+   "weekly_sum": 1292405190,
+   "weekly_excess_pct": 0.2
+  },
+  "2011": {
+   "daily_sum": 811029839,
+   "weekly_sum": 813030464,
+   "weekly_excess_pct": 0.25
+  },
+  "2012": {
+   "daily_sum": 704604113,
+   "weekly_sum": 728959888,
+   "weekly_excess_pct": 3.46
+  },
+  "2013": {
+   "daily_sum": 4313768184,
+   "weekly_sum": 4328371598,
+   "weekly_excess_pct": 0.34
+  },
+  "2014": {
+   "daily_sum": 3681080978,
+   "weekly_sum": 3690849798,
+   "weekly_excess_pct": 0.27
+  },
+  "2015": {
+   "daily_sum": 1709139141,
+   "weekly_sum": 1724474403,
+   "weekly_excess_pct": 0.9
+  },
+  "2016": {
+   "daily_sum": 1527424289,
+   "weekly_sum": 1557847448,
+   "weekly_excess_pct": 1.99
+  },
+  "2017": {
+   "daily_sum": 1129860787,
+   "weekly_sum": 1132820272,
+   "weekly_excess_pct": 0.26
+  },
+  "2018": {
+   "daily_sum": 1075217374,
+   "weekly_sum": 1083646476,
+   "weekly_excess_pct": 0.78
+  },
+  "2019": {
+   "daily_sum": 1576016022,
+   "weekly_sum": 1575235984,
+   "weekly_excess_pct": -0.05
+  },
+  "2020": {
+   "daily_sum": 1777418414,
+   "weekly_sum": 1772345789,
+   "weekly_excess_pct": -0.29
+  },
+  "2021": {
+   "daily_sum": 1684872174,
+   "weekly_sum": 1682295735,
+   "weekly_excess_pct": -0.15
+  },
+  "2022": {
+   "daily_sum": 1417701720,
+   "weekly_sum": 1675992197,
+   "weekly_excess_pct": 18.22
+  },
+  "2023": {
+   "daily_sum": 1067945271,
+   "weekly_sum": 1273318544,
+   "weekly_excess_pct": 19.23
+  },
+  "2024": {
+   "daily_sum": 1179515952,
+   "weekly_sum": 1438226155,
+   "weekly_excess_pct": 21.93
+  },
+  "2025": {
+   "daily_sum": 1285734902,
+   "weekly_sum": 1555671483,
+   "weekly_excess_pct": 20.99
+  },
+  "2026": {
+   "daily_sum": 1313238069,
+   "weekly_sum": 1562558366,
+   "weekly_excess_pct": 18.99
+  }
+ },
+ "EMIRATESNBD.AE": {
+  "2010": {
+   "daily_sum": 86164621,
+   "weekly_sum": 86220580,
+   "weekly_excess_pct": 0.06
+  },
+  "2011": {
+   "daily_sum": 113797186,
+   "weekly_sum": 113955383,
+   "weekly_excess_pct": 0.14
+  },
+  "2012": {
+   "daily_sum": 108202694,
+   "weekly_sum": 110394974,
+   "weekly_excess_pct": 2.03
+  },
+  "2013": {
+   "daily_sum": 234348368,
+   "weekly_sum": 234287693,
+   "weekly_excess_pct": -0.03
+  },
+  "2014": {
+   "daily_sum": 209991773,
+   "weekly_sum": 209624459,
+   "weekly_excess_pct": -0.17
+  },
+  "2015": {
+   "daily_sum": 173656809,
+   "weekly_sum": 179675166,
+   "weekly_excess_pct": 3.47
+  },
+  "2016": {
+   "daily_sum": 136791908,
+   "weekly_sum": 138224390,
+   "weekly_excess_pct": 1.05
+  },
+  "2017": {
+   "daily_sum": 137539357,
+   "weekly_sum": 137539357,
+   "weekly_excess_pct": 0.0
+  },
+  "2018": {
+   "daily_sum": 246887584,
+   "weekly_sum": 247215286,
+   "weekly_excess_pct": 0.13
+  },
+  "2019": {
+   "daily_sum": 591693074,
+   "weekly_sum": 593333846,
+   "weekly_excess_pct": 0.28
+  },
+  "2020": {
+   "daily_sum": 1079745914,
+   "weekly_sum": 1077924193,
+   "weekly_excess_pct": -0.17
+  },
+  "2021": {
+   "daily_sum": 403203009,
+   "weekly_sum": 403056256,
+   "weekly_excess_pct": -0.04
+  },
+  "2022": {
+   "daily_sum": 576130029,
+   "weekly_sum": 757789232,
+   "weekly_excess_pct": 31.53
+  },
+  "2023": {
+   "daily_sum": 546086016,
+   "weekly_sum": 727092039,
+   "weekly_excess_pct": 33.15
+  },
+  "2024": {
+   "daily_sum": 514109153,
+   "weekly_sum": 640673166,
+   "weekly_excess_pct": 24.62
+  },
+  "2025": {
+   "daily_sum": 459955626,
+   "weekly_sum": 563458257,
+   "weekly_excess_pct": 22.5
+  },
+  "2026": {
+   "daily_sum": 536134915,
+   "weekly_sum": 663590901,
+   "weekly_excess_pct": 23.77
+  }
+ },
+ "2010.SR": {
+  "2010": {
+   "daily_sum": 811791009,
+   "weekly_sum": 854899246,
+   "weekly_excess_pct": 5.31
+  },
+  "2011": {
+   "daily_sum": 947304478,
+   "weekly_sum": 1152552713,
+   "weekly_excess_pct": 21.67
+  },
+  "2012": {
+   "daily_sum": 895895144,
+   "weekly_sum": 1085691611,
+   "weekly_excess_pct": 21.19
+  },
+  "2013": {
+   "daily_sum": 885629962,
+   "weekly_sum": 946148198,
+   "weekly_excess_pct": 6.83
+  },
+  "2014": {
+   "daily_sum": 1045918187,
+   "weekly_sum": 1047278589,
+   "weekly_excess_pct": 0.13
+  },
+  "2015": {
+   "daily_sum": 1504052135,
+   "weekly_sum": 1507854971,
+   "weekly_excess_pct": 0.25
+  },
+  "2016": {
+   "daily_sum": 1551251697,
+   "weekly_sum": 1559974258,
+   "weekly_excess_pct": 0.56
+  },
+  "2017": {
+   "daily_sum": 903775553,
+   "weekly_sum": 900831709,
+   "weekly_excess_pct": -0.33
+  },
+  "2018": {
+   "daily_sum": 1090490116,
+   "weekly_sum": 1096897166,
+   "weekly_excess_pct": 0.59
+  },
+  "2019": {
+   "daily_sum": 740969597,
+   "weekly_sum": 739697846,
+   "weekly_excess_pct": -0.17
+  },
+  "2020": {
+   "daily_sum": 1502562036,
+   "weekly_sum": 1498539111,
+   "weekly_excess_pct": -0.27
+  },
+  "2021": {
+   "daily_sum": 413468202,
+   "weekly_sum": 413271655,
+   "weekly_excess_pct": -0.05
+  },
+  "2022": {
+   "daily_sum": 600599968,
+   "weekly_sum": 601584362,
+   "weekly_excess_pct": 0.16
+  },
+  "2023": {
+   "daily_sum": 251543760,
+   "weekly_sum": 251051307,
+   "weekly_excess_pct": -0.2
+  },
+  "2024": {
+   "daily_sum": 412429961,
+   "weekly_sum": 416405919,
+   "weekly_excess_pct": 0.96
+  },
+  "2025": {
+   "daily_sum": 407202699,
+   "weekly_sum": 405155819,
+   "weekly_excess_pct": -0.5
+  },
+  "2026": {
+   "daily_sum": 407590874,
+   "weekly_sum": 405661796,
+   "weekly_excess_pct": -0.47
+  }
+ },
+ "1120.SR": {
+  "2010": {
+   "daily_sum": 840112409,
+   "weekly_sum": 880346036,
+   "weekly_excess_pct": 4.79
+  },
+  "2011": {
+   "daily_sum": 898263750,
+   "weekly_sum": 1101939340,
+   "weekly_excess_pct": 22.67
+  },
+  "2012": {
+   "daily_sum": 1246020429,
+   "weekly_sum": 1492580697,
+   "weekly_excess_pct": 19.79
+  },
+  "2013": {
+   "daily_sum": 1673064883,
+   "weekly_sum": 1771010187,
+   "weekly_excess_pct": 5.85
+  },
+  "2014": {
+   "daily_sum": 3719966237,
+   "weekly_sum": 3814146381,
+   "weekly_excess_pct": 2.53
+  },
+  "2015": {
+   "daily_sum": 2988911780,
+   "weekly_sum": 2987493303,
+   "weekly_excess_pct": -0.05
+  },
+  "2016": {
+   "daily_sum": 2036207654,
+   "weekly_sum": 2054853635,
+   "weekly_excess_pct": 0.92
+  },
+  "2017": {
+   "daily_sum": 2888301130,
+   "weekly_sum": 2883929769,
+   "weekly_excess_pct": -0.15
+  },
+  "2018": {
+   "daily_sum": 2722413363,
+   "weekly_sum": 2762260905,
+   "weekly_excess_pct": 1.46
+  },
+  "2019": {
+   "daily_sum": 3971326426,
+   "weekly_sum": 3958951222,
+   "weekly_excess_pct": -0.31
+  },
+  "2020": {
+   "daily_sum": 3263541369,
+   "weekly_sum": 3244726824,
+   "weekly_excess_pct": -0.58
+  },
+  "2021": {
+   "daily_sum": 2029589761,
+   "weekly_sum": 2027884453,
+   "weekly_excess_pct": -0.08
+  },
+  "2022": {
+   "daily_sum": 2132612631,
+   "weekly_sum": 2133277903,
+   "weekly_excess_pct": 0.03
+  },
+  "2023": {
+   "daily_sum": 1066990263,
+   "weekly_sum": 1064716644,
+   "weekly_excess_pct": -0.21
+  },
+  "2024": {
+   "daily_sum": 1612161403,
+   "weekly_sum": 1633572779,
+   "weekly_excess_pct": 1.33
+  },
+  "2025": {
+   "daily_sum": 1224109779,
+   "weekly_sum": 1206631620,
+   "weekly_excess_pct": -1.43
+  },
+  "2026": {
+   "daily_sum": 1349395706,
+   "weekly_sum": 1345462489,
+   "weekly_excess_pct": -0.29
+  }
+ },
+ "NBK.KW": {
+  "2005": {
+   "daily_sum": 531631087,
+   "weekly_sum": 531631087,
+   "weekly_excess_pct": 0.0
+  },
+  "2006": {
+   "daily_sum": 334733666,
+   "weekly_sum": 334733666,
+   "weekly_excess_pct": 0.0
+  },
+  "2007": {
+   "daily_sum": 756781984,
+   "weekly_sum": 779118824,
+   "weekly_excess_pct": 2.95
+  },
+  "2008": {
+   "daily_sum": 1940462054,
+   "weekly_sum": 1918125214,
+   "weekly_excess_pct": -1.15
+  },
+  "2009": {
+   "daily_sum": 2468331449,
+   "weekly_sum": 2509593485,
+   "weekly_excess_pct": 1.67
+  },
+  "2010": {
+   "daily_sum": 1553799793,
+   "weekly_sum": 1560435929,
+   "weekly_excess_pct": 0.43
+  },
+  "2011": {
+   "daily_sum": 1065361731,
+   "weekly_sum": 1073308433,
+   "weekly_excess_pct": 0.75
+  },
+  "2012": {
+   "daily_sum": 773081559,
+   "weekly_sum": 779368695,
+   "weekly_excess_pct": 0.81
+  },
+  "2013": {
+   "daily_sum": 662968153,
+   "weekly_sum": 661447080,
+   "weekly_excess_pct": -0.23
+  },
+  "2014": {
+   "daily_sum": 998881398,
+   "weekly_sum": 1014233346,
+   "weekly_excess_pct": 1.54
+  },
+  "2015": {
+   "daily_sum": 601376774,
+   "weekly_sum": 601376774,
+   "weekly_excess_pct": 0.0
+  },
+  "2016": {
+   "daily_sum": 768988593,
+   "weekly_sum": 772493211,
+   "weekly_excess_pct": 0.46
+  },
+  "2017": {
+   "daily_sum": 863653252,
+   "weekly_sum": 863653252,
+   "weekly_excess_pct": 0.0
+  },
+  "2018": {
+   "daily_sum": 1191684577,
+   "weekly_sum": 1201880252,
+   "weekly_excess_pct": 0.86
+  },
+  "2019": {
+   "daily_sum": 1667594208,
+   "weekly_sum": 1675513550,
+   "weekly_excess_pct": 0.47
+  },
+  "2020": {
+   "daily_sum": 3205876869,
+   "weekly_sum": 3187761852,
+   "weekly_excess_pct": -0.57
+  },
+  "2021": {
+   "daily_sum": 1641331928,
+   "weekly_sum": 1641331928,
+   "weekly_excess_pct": 0.0
+  },
+  "2022": {
+   "daily_sum": 1480349614,
+   "weekly_sum": 1487925778,
+   "weekly_excess_pct": 0.51
+  },
+  "2023": {
+   "daily_sum": 1134143900,
+   "weekly_sum": 1134143900,
+   "weekly_excess_pct": 0.0
+  },
+  "2024": {
+   "daily_sum": 1260874411,
+   "weekly_sum": 1263033148,
+   "weekly_excess_pct": 0.17
+  },
+  "2025": {
+   "daily_sum": 1372095549,
+   "weekly_sum": 1372303735,
+   "weekly_excess_pct": 0.02
+  },
+  "2026": {
+   "daily_sum": 1563548409,
+   "weekly_sum": 1561181486,
+   "weekly_excess_pct": -0.15
+  }
+ }
+}

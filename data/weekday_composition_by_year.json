@@ -1,0 +1,3331 @@
+{
+ "^TA125.TA": {
+  "2000": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 52
+  },
+  "2001": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 53,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 52
+  },
+  "2002": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 53,
+   "Wed_zero_volume": 52
+  },
+  "2003": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 53
+  },
+  "2004": {
+   "Fri_zero_volume": 53,
+   "Mon_zero_volume": 52,
+   "Thu_null": 1,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 52
+  },
+  "2005": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 52
+  },
+  "2006": {
+   "Fri_zero_volume": 52,
+   "Mon_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_zero_volume": 52,
+   "Wed_zero_volume": 52
+  },
+  "2007": {
+   "Fri_zero_volume": 50,
+   "Mon_zero_volume": 50,
+   "Thu_zero_volume": 49,
+   "Tue_zero_volume": 48,
+   "Wed_zero_volume": 48
+  },
+  "2008": {
+   "Fri_zero_volume": 51,
+   "Mon_zero_volume": 48,
+   "Thu_zero_volume": 50,
+   "Tue_zero_volume": 50,
+   "Wed_zero_volume": 50
+  },
+  "2009": {
+   "Fri_zero_volume": 51,
+   "Mon_zero_volume": 51,
+   "Thu_zero_volume": 50,
+   "Tue_zero_volume": 49,
+   "Wed_zero_volume": 49
+  },
+  "2010": {
+   "Fri_zero_volume": 51,
+   "Mon_zero_volume": 49,
+   "Thu_zero_volume": 49,
+   "Tue_zero_volume": 48,
+   "Wed_zero_volume": 48
+  },
+  "2011": {
+   "Fri_zero_volume": 50,
+   "Mon_priced": 27,
+   "Mon_zero_volume": 22,
+   "Thu_priced": 25,
+   "Thu_zero_volume": 24,
+   "Tue_priced": 27,
+   "Tue_zero_volume": 21,
+   "Wed_priced": 25,
+   "Wed_zero_volume": 23
+  },
+  "2012": {
+   "Fri_zero_volume": 49,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 44,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 3
+  },
+  "2013": {
+   "Fri_null": 11,
+   "Fri_zero_volume": 39,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_null": 1,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 1
+  },
+  "2014": {
+   "Fri_null": 46,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 3,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_null": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_null": 1,
+   "Mon_priced": 44,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 44,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 4
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_null": 4,
+   "Mon_priced": 49,
+   "Thu_null": 3,
+   "Thu_priced": 49,
+   "Tue_null": 3,
+   "Tue_priced": 49,
+   "Wed_null": 2,
+   "Wed_priced": 50
+  },
+  "2019": {
+   "Fri_null": 51,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 49,
+   "Thu_null": 3,
+   "Thu_priced": 49,
+   "Tue_null": 1,
+   "Tue_priced": 49,
+   "Wed_null": 1,
+   "Wed_priced": 50
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 46,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "TEVA.TA": {
+  "2002": {
+   "Fri_null": 3,
+   "Fri_zero_volume": 17,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_null": 1,
+   "Fri_zero_volume": 51,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_zero_volume": 53,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 6,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_null": 16,
+   "Fri_zero_volume": 36,
+   "Mon_priced": 46,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_null": 1,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 8,
+   "Wed_null": 1,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 7
+  },
+  "2007": {
+   "Fri_null": 23,
+   "Fri_zero_volume": 27,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_null": 21,
+   "Fri_zero_volume": 30,
+   "Mon_priced": 48,
+   "Thu_null": 1,
+   "Thu_priced": 49,
+   "Tue_null": 1,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2009": {
+   "Fri_null": 1,
+   "Fri_zero_volume": 50,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2010": {
+   "Fri_null": 4,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 46,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 45,
+   "Fri_zero_volume": 5,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2012": {
+   "Fri_null": 48,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "LUMI.TA": {
+  "2007": {
+   "Mon_priced": 1
+  },
+  "2008": {
+   "Fri_null": 51,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 46,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 3
+  },
+  "2009": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2010": {
+   "Fri_null": 50,
+   "Fri_priced": 1,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 50,
+   "Mon_priced": 43,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 39,
+   "Thu_zero_volume": 10,
+   "Tue_priced": 41,
+   "Tue_zero_volume": 7,
+   "Wed_priced": 39,
+   "Wed_zero_volume": 9
+  },
+  "2012": {
+   "Fri_null": 49,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "POLI.TA": {
+  "2002": {
+   "Fri_null": 16,
+   "Fri_zero_volume": 4,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 11,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_null": 43,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_null": 35,
+   "Fri_zero_volume": 17,
+   "Mon_priced": 46,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 9,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 8
+  },
+  "2007": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_null": 40,
+   "Fri_zero_volume": 11,
+   "Mon_priced": 48,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2009": {
+   "Fri_null": 42,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2010": {
+   "Fri_null": 38,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 38,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2012": {
+   "Fri_null": 42,
+   "Fri_zero_volume": 7,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "DSCT.TA": {
+  "2002": {
+   "Fri_null": 20,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_null": 52,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_null": 29,
+   "Fri_zero_volume": 24,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_null": 16,
+   "Fri_zero_volume": 36,
+   "Mon_priced": 46,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_null": 1,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 8,
+   "Wed_null": 1,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 7
+  },
+  "2007": {
+   "Fri_null": 23,
+   "Fri_zero_volume": 27,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_null": 21,
+   "Fri_zero_volume": 30,
+   "Mon_priced": 48,
+   "Thu_null": 1,
+   "Thu_priced": 49,
+   "Tue_null": 1,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2009": {
+   "Fri_null": 1,
+   "Fri_zero_volume": 50,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2010": {
+   "Fri_null": 2,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 48,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 44,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 45,
+   "Fri_zero_volume": 5,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2012": {
+   "Fri_null": 49,
+   "Mon_priced": 50,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "NICE.TA": {
+  "2002": {
+   "Fri_null": 16,
+   "Fri_zero_volume": 4,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 11,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_null": 43,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_null": 35,
+   "Fri_zero_volume": 17,
+   "Mon_priced": 46,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 9,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 8
+  },
+  "2007": {
+   "Fri_null": 41,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_null": 40,
+   "Fri_zero_volume": 11,
+   "Mon_priced": 48,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2009": {
+   "Fri_null": 42,
+   "Fri_zero_volume": 9,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2010": {
+   "Fri_null": 38,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 38,
+   "Fri_zero_volume": 12,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2012": {
+   "Fri_null": 42,
+   "Fri_zero_volume": 7,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "ESLT.TA": {
+  "2002": {
+   "Fri_null": 12,
+   "Fri_zero_volume": 8,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_null": 1,
+   "Fri_zero_volume": 51,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_zero_volume": 53,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 6,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_null": 16,
+   "Fri_zero_volume": 36,
+   "Mon_priced": 46,
+   "Mon_zero_volume": 6,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_null": 1,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 8,
+   "Wed_null": 1,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 7
+  },
+  "2007": {
+   "Fri_null": 23,
+   "Fri_zero_volume": 27,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_null": 21,
+   "Fri_zero_volume": 30,
+   "Mon_priced": 48,
+   "Thu_null": 1,
+   "Thu_priced": 49,
+   "Tue_null": 1,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2009": {
+   "Fri_null": 1,
+   "Fri_zero_volume": 50,
+   "Mon_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2010": {
+   "Fri_null": 4,
+   "Fri_priced": 1,
+   "Fri_zero_volume": 46,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 6
+  },
+  "2011": {
+   "Fri_null": 45,
+   "Fri_zero_volume": 5,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 45,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 43,
+   "Wed_zero_volume": 5
+  },
+  "2012": {
+   "Fri_null": 48,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "ICL.TA": {
+  "2002": {
+   "Fri_zero_volume": 20,
+   "Mon_priced": 20,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 20,
+   "Tue_priced": 21,
+   "Wed_priced": 20
+  },
+  "2003": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Fri_zero_volume": 53,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 6,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2005": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2006": {
+   "Fri_zero_volume": 52,
+   "Mon_priced": 45,
+   "Mon_zero_volume": 7,
+   "Thu_priced": 43,
+   "Thu_zero_volume": 9,
+   "Tue_priced": 43,
+   "Tue_zero_volume": 9,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 8
+  },
+  "2007": {
+   "Fri_zero_volume": 50,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2008": {
+   "Fri_zero_volume": 51,
+   "Mon_priced": 33,
+   "Mon_zero_volume": 15,
+   "Thu_priced": 35,
+   "Thu_zero_volume": 15,
+   "Tue_priced": 34,
+   "Tue_zero_volume": 16,
+   "Wed_priced": 35,
+   "Wed_zero_volume": 15
+  },
+  "2009": {
+   "Fri_zero_volume": 51,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2010": {
+   "Fri_null": 17,
+   "Fri_zero_volume": 34,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2011": {
+   "Fri_null": 37,
+   "Fri_zero_volume": 13,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2012": {
+   "Fri_null": 42,
+   "Fri_zero_volume": 7,
+   "Mon_priced": 50,
+   "Thu_priced": 48,
+   "Tue_priced": 50,
+   "Wed_priced": 49
+  },
+  "2013": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Wed_priced": 48
+  },
+  "2014": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Fri_null": 51,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2017": {
+   "Fri_null": 50,
+   "Mon_priced": 49,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Fri_null": 52,
+   "Mon_priced": 49,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Fri_null": 53,
+   "Mon_priced": 48,
+   "Thu_priced": 50,
+   "Tue_priced": 48,
+   "Wed_priced": 49
+  },
+  "2022": {
+   "Fri_null": 52,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 49,
+   "Wed_priced": 50
+  },
+  "2023": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Fri_null": 52,
+   "Mon_priced": 50,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Fri_null": 52,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2026": {
+   "Fri_null": 1,
+   "Fri_priced": 45,
+   "Fri_zero_volume": 1,
+   "Mon_priced": 50,
+   "Thu_priced": 49,
+   "Tue_priced": 47,
+   "Wed_priced": 48
+  }
+ },
+ "EMAAR.AE": {
+  "2010": {
+   "Mon_priced": 40,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 35,
+   "Sun_zero_volume": 8,
+   "Thu_priced": 40,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 41,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 1
+  },
+  "2011": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  },
+  "2012": {
+   "Mon_priced": 51,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 51,
+   "Wed_priced": 52
+  },
+  "2013": {
+   "Mon_priced": 51,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 48,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2014": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Thu_priced": 52,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2015": {
+   "Mon_priced": 51,
+   "Sun_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Mon_priced": 49,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2017": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 4,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2019": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 1,
+   "Sun_priced": 46,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 5
+  },
+  "2021": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2022": {
+   "Mon_priced": 47,
+   "Mon_zero_volume": 5,
+   "Sun_null": 48,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2023": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 53,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2024": {
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_null": 1,
+   "Thu_priced": 51,
+   "Tue_null": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_null": 2,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 4
+  },
+  "2025": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_priced": 51,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_null": 1,
+   "Wed_priced": 52
+  },
+  "2026": {
+   "Fri_priced": 1,
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Sun_null": 51,
+   "Thu_null": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  }
+ },
+ "DFM.AE": {
+  "2010": {
+   "Mon_priced": 40,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 36,
+   "Sun_zero_volume": 7,
+   "Thu_priced": 41,
+   "Thu_zero_volume": 1,
+   "Tue_null": 1,
+   "Tue_priced": 41,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 1
+  },
+  "2011": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2012": {
+   "Mon_priced": 51,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 51,
+   "Wed_priced": 52
+  },
+  "2013": {
+   "Mon_priced": 51,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2014": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Thu_priced": 52,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2015": {
+   "Mon_priced": 51,
+   "Sun_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Mon_priced": 49,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2017": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 4,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2019": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 1,
+   "Sun_priced": 46,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 5
+  },
+  "2021": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2022": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 48,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2023": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_null": 53,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_null": 1,
+   "Thu_priced": 51,
+   "Tue_null": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_null": 2,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 4
+  },
+  "2025": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_priced": 51,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 52
+  },
+  "2026": {
+   "Fri_priced": 1,
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Sun_null": 51,
+   "Thu_null": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  }
+ },
+ "EMIRATESNBD.AE": {
+  "2010": {
+   "Mon_priced": 39,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 32,
+   "Sun_zero_volume": 9,
+   "Thu_priced": 38,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 38,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 40,
+   "Wed_zero_volume": 1
+  },
+  "2011": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 42,
+   "Sun_zero_volume": 9,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 44,
+   "Tue_zero_volume": 6,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 9
+  },
+  "2012": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2013": {
+   "Mon_priced": 51,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 48,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2014": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 51,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2015": {
+   "Mon_priced": 47,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 43,
+   "Sun_zero_volume": 8,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2016": {
+   "Mon_priced": 46,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 41,
+   "Sun_zero_volume": 11,
+   "Thu_priced": 44,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  },
+  "2017": {
+   "Mon_priced": 44,
+   "Mon_zero_volume": 8,
+   "Sun_priced": 39,
+   "Sun_zero_volume": 13,
+   "Thu_priced": 44,
+   "Thu_zero_volume": 7,
+   "Tue_priced": 45,
+   "Tue_zero_volume": 7,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 6
+  },
+  "2018": {
+   "Mon_priced": 45,
+   "Mon_zero_volume": 8,
+   "Sun_null": 1,
+   "Sun_priced": 42,
+   "Sun_zero_volume": 9,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 46,
+   "Tue_zero_volume": 6,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2019": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 1,
+   "Sun_priced": 44,
+   "Sun_zero_volume": 7,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 5
+  },
+  "2021": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2022": {
+   "Mon_priced": 47,
+   "Mon_zero_volume": 5,
+   "Sun_null": 48,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2023": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 53,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2024": {
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_null": 1,
+   "Thu_priced": 51,
+   "Tue_null": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_null": 2,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 4
+  },
+  "2025": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_priced": 51,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_null": 1,
+   "Wed_priced": 52
+  },
+  "2026": {
+   "Fri_priced": 1,
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Sun_null": 51,
+   "Thu_null": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  }
+ },
+ "DIB.AE": {
+  "2010": {
+   "Mon_priced": 39,
+   "Mon_zero_volume": 5,
+   "Sun_priced": 34,
+   "Sun_zero_volume": 9,
+   "Thu_priced": 41,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 41,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 43
+  },
+  "2011": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 46,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  },
+  "2012": {
+   "Mon_priced": 51,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 51,
+   "Wed_priced": 52
+  },
+  "2013": {
+   "Mon_priced": 51,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 48,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2014": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Thu_priced": 52,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2015": {
+   "Mon_priced": 51,
+   "Sun_priced": 51,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2016": {
+   "Mon_priced": 49,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 2
+  },
+  "2017": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2018": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 4,
+   "Sun_null": 3,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2019": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 46,
+   "Sun_zero_volume": 6,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 1,
+   "Sun_priced": 46,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 5
+  },
+  "2021": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 5,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2022": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 48,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2023": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_null": 53,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2024": {
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_null": 1,
+   "Thu_priced": 51,
+   "Tue_null": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_null": 2,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 4
+  },
+  "2025": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 52,
+   "Thu_priced": 51,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_null": 1,
+   "Wed_priced": 52
+  },
+  "2026": {
+   "Fri_priced": 1,
+   "Mon_null": 2,
+   "Mon_priced": 47,
+   "Mon_zero_volume": 2,
+   "Sun_null": 51,
+   "Thu_null": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 3
+  }
+ },
+ "2010.SR": {
+  "2010": {
+   "Mon_priced": 36,
+   "Mon_zero_volume": 5,
+   "Sun_priced": 35,
+   "Sun_zero_volume": 8,
+   "Thu_null": 5,
+   "Thu_priced": 32,
+   "Thu_zero_volume": 6,
+   "Tue_null": 1,
+   "Tue_priced": 38,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 38,
+   "Wed_zero_volume": 4
+  },
+  "2011": {
+   "Mon_null": 1,
+   "Mon_priced": 38,
+   "Mon_zero_volume": 11,
+   "Sun_null": 2,
+   "Sun_priced": 38,
+   "Sun_zero_volume": 12,
+   "Thu_null": 32,
+   "Thu_zero_volume": 20,
+   "Tue_priced": 39,
+   "Tue_zero_volume": 11,
+   "Wed_priced": 40,
+   "Wed_zero_volume": 10
+  },
+  "2012": {
+   "Mon_priced": 46,
+   "Mon_zero_volume": 5,
+   "Sun_null": 3,
+   "Sun_priced": 37,
+   "Sun_zero_volume": 12,
+   "Thu_null": 39,
+   "Thu_zero_volume": 13,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_null": 1,
+   "Wed_priced": 44,
+   "Wed_zero_volume": 5
+  },
+  "2013": {
+   "Mon_priced": 49,
+   "Sun_null": 1,
+   "Sun_priced": 38,
+   "Sun_zero_volume": 12,
+   "Thu_null": 15,
+   "Thu_priced": 20,
+   "Thu_zero_volume": 15,
+   "Tue_priced": 51,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2014": {
+   "Mon_priced": 50,
+   "Sun_priced": 50,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51
+  },
+  "2015": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51
+  },
+  "2016": {
+   "Mon_null": 4,
+   "Mon_priced": 44,
+   "Mon_zero_volume": 4,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_null": 1,
+   "Thu_priced": 49,
+   "Tue_null": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_null": 1,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2017": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Sun_null": 1,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_null": 3,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2018": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 2,
+   "Sun_null": 1,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2019": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2021": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2022": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 50,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2023": {
+   "Mon_priced": 46,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 40,
+   "Sun_zero_volume": 10,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 49
+  },
+  "2024": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_null": 1,
+   "Sun_priced": 44,
+   "Sun_zero_volume": 5,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Mon_priced": 50,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 45,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2026": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Sun_null": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 48
+  }
+ },
+ "1120.SR": {
+  "2010": {
+   "Mon_priced": 36,
+   "Mon_zero_volume": 5,
+   "Sun_priced": 35,
+   "Sun_zero_volume": 8,
+   "Thu_null": 5,
+   "Thu_priced": 32,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 39,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 38,
+   "Wed_zero_volume": 4
+  },
+  "2011": {
+   "Mon_null": 1,
+   "Mon_priced": 49,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_null": 36,
+   "Thu_priced": 2,
+   "Thu_zero_volume": 14,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2012": {
+   "Mon_priced": 51,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_null": 23,
+   "Thu_priced": 21,
+   "Thu_zero_volume": 8,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 1,
+   "Wed_null": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 2
+  },
+  "2013": {
+   "Mon_priced": 49,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 2,
+   "Thu_null": 13,
+   "Thu_priced": 24,
+   "Thu_zero_volume": 13,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2014": {
+   "Mon_priced": 50,
+   "Sun_priced": 50,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 51
+  },
+  "2015": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 51,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 51
+  },
+  "2016": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2017": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Sun_null": 1,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_null": 3,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 4
+  },
+  "2018": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 3
+  },
+  "2019": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 50,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 2,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 50,
+   "Wed_priced": 50
+  },
+  "2021": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2022": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 2,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 3
+  },
+  "2023": {
+   "Mon_priced": 46,
+   "Mon_zero_volume": 4,
+   "Sun_priced": 39,
+   "Sun_zero_volume": 11,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 49
+  },
+  "2024": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 44,
+   "Sun_zero_volume": 6,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2025": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Thu_priced": 47,
+   "Thu_zero_volume": 4,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2026": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Sun_null": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 48
+  }
+ },
+ "NBK.KW": {
+  "2000": {
+   "Mon_priced": 45,
+   "Mon_zero_volume": 7,
+   "Sun_null": 46,
+   "Sun_zero_volume": 6,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 45,
+   "Tue_zero_volume": 7,
+   "Wed_priced": 42,
+   "Wed_zero_volume": 10
+  },
+  "2001": {
+   "Mon_priced": 45,
+   "Mon_zero_volume": 8,
+   "Sun_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 44,
+   "Tue_zero_volume": 8,
+   "Wed_priced": 47,
+   "Wed_zero_volume": 5
+  },
+  "2002": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2003": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_zero_volume": 52,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 4
+  },
+  "2004": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Sun_zero_volume": 52,
+   "Thu_zero_volume": 53,
+   "Tue_priced": 51,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2005": {
+   "Mon_priced": 52,
+   "Sun_null": 49,
+   "Sun_zero_volume": 3,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 52,
+   "Wed_priced": 51,
+   "Wed_zero_volume": 1
+  },
+  "2006": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 52,
+   "Thu_zero_volume": 52,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2007": {
+   "Mon_priced": 50,
+   "Mon_zero_volume": 2,
+   "Sun_null": 52,
+   "Thu_priced": 2,
+   "Thu_zero_volume": 50,
+   "Tue_priced": 50,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 1
+  },
+  "2008": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 4,
+   "Sun_null": 51,
+   "Sun_priced": 1,
+   "Thu_priced": 46,
+   "Thu_zero_volume": 6,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 4,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 3
+  },
+  "2009": {
+   "Mon_priced": 48,
+   "Sun_null": 51,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2010": {
+   "Mon_priced": 51,
+   "Mon_zero_volume": 1,
+   "Sun_null": 23,
+   "Sun_priced": 28,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 49,
+   "Tue_priced": 50,
+   "Wed_priced": 51
+  },
+  "2011": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 46,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 46,
+   "Wed_zero_volume": 4
+  },
+  "2012": {
+   "Mon_priced": 47,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 37,
+   "Sun_zero_volume": 15,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 52
+  },
+  "2013": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 37,
+   "Sun_zero_volume": 15,
+   "Thu_priced": 48,
+   "Tue_priced": 48,
+   "Wed_priced": 51
+  },
+  "2014": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 46,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 49
+  },
+  "2015": {
+   "Mon_null": 3,
+   "Mon_priced": 48,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_null": 2,
+   "Thu_priced": 46,
+   "Tue_null": 3,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_null": 3,
+   "Wed_priced": 46
+  },
+  "2016": {
+   "Mon_null": 2,
+   "Mon_priced": 49,
+   "Sun_null": 1,
+   "Sun_priced": 45,
+   "Thu_null": 2,
+   "Thu_priced": 46,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 50,
+   "Wed_null": 2,
+   "Wed_priced": 48,
+   "Wed_zero_volume": 1
+  },
+  "2017": {
+   "Mon_null": 2,
+   "Mon_priced": 48,
+   "Mon_zero_volume": 2,
+   "Sun_null": 2,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 48,
+   "Thu_zero_volume": 4,
+   "Tue_null": 2,
+   "Tue_priced": 50,
+   "Wed_null": 1,
+   "Wed_priced": 51
+  },
+  "2018": {
+   "Mon_null": 1,
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_null": 2,
+   "Sun_priced": 48,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 49,
+   "Thu_zero_volume": 3,
+   "Tue_priced": 49,
+   "Tue_zero_volume": 3,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2019": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 3,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 3,
+   "Thu_priced": 50,
+   "Thu_zero_volume": 2,
+   "Tue_priced": 48,
+   "Tue_zero_volume": 5,
+   "Wed_priced": 50,
+   "Wed_zero_volume": 2
+  },
+  "2020": {
+   "Mon_priced": 48,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 47,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 46,
+   "Tue_priced": 50,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2021": {
+   "Mon_priced": 49,
+   "Mon_zero_volume": 1,
+   "Sun_priced": 45,
+   "Sun_zero_volume": 2,
+   "Thu_priced": 47,
+   "Tue_priced": 51,
+   "Wed_priced": 50
+  },
+  "2022": {
+   "Mon_priced": 49,
+   "Sun_priced": 45,
+   "Thu_priced": 50,
+   "Tue_priced": 49,
+   "Wed_priced": 49,
+   "Wed_zero_volume": 1
+  },
+  "2023": {
+   "Mon_priced": 49,
+   "Sun_priced": 42,
+   "Sun_zero_volume": 4,
+   "Thu_null": 1,
+   "Thu_priced": 48,
+   "Tue_priced": 47,
+   "Tue_zero_volume": 1,
+   "Wed_priced": 50
+  },
+  "2024": {
+   "Mon_null": 1,
+   "Mon_priced": 49,
+   "Sun_null": 1,
+   "Sun_priced": 46,
+   "Thu_priced": 49,
+   "Tue_priced": 51,
+   "Wed_priced": 51
+  },
+  "2025": {
+   "Mon_priced": 50,
+   "Sun_priced": 49,
+   "Sun_zero_volume": 1,
+   "Thu_priced": 46,
+   "Tue_priced": 50,
+   "Wed_priced": 51
+  },
+  "2026": {
+   "Mon_priced": 50,
+   "Sun_null": 1,
+   "Sun_priced": 43,
+   "Sun_zero_volume": 4,
+   "Thu_priced": 46,
+   "Thu_zero_volume": 1,
+   "Tue_priced": 49,
+   "Wed_priced": 49
+  }
+ }
+}

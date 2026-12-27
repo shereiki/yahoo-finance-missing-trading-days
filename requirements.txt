@@ -1,0 +1,2 @@
+# All verification scripts in scripts/ and the SVG chart builder in figures/build_charts.py
+# use the Python 3.8+ standard library only (no third-party packages required).
