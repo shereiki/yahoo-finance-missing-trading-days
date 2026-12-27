@@ -227,9 +227,9 @@ def build_fig2_desktop(data_dir):
         ("2010.SR", "Saudi Arabia: SABIC", "No Saturdays in any year", list(range(2010, 2027))),
     ]
 
-    top_y = 66.0
+    top_y = 70.0
     bot_y = 248.0
-    max_v = 260.0
+    max_v = 285.0
     y_ticks = [0, 50, 100, 150, 200, 250]
 
     def sy(v):
@@ -290,23 +290,24 @@ def build_fig2_desktop(data_dir):
                 cx = bx + bar_w / 2.0
                 el.append(txt(cx, bot_y + 15, str(yr), size=9.2, fill=MUTED, anchor="middle"))
 
-        # Explicit annotation on Saudi panel highlighting the missing pre-mid-2013 Saturdays
+        # Clear, self-explanatory annotation in open headroom above the 250 line pointing to 2010-2012 gap
         if sym == "2010.SR":
-            bx_l = px0 + 2
-            bx_r = px0 + 3 * step - 2
-            by_top = sy(214)
-            el.append('  <line x1="{x1:.1f}" y1="{y:.1f}" x2="{x2:.1f}" y2="{y:.1f}" stroke="{c}" stroke-width="1.0" stroke-dasharray="2.5,2"/>'.format(
-                x1=bx_l, x2=bx_r, y=by_top, c=OCHRE
+            cx_gap = px0 + 1.5 * step
+            lbl_y = sy(273)
+            el.append(txt(px0, lbl_y, "Saturdays absent before mid-2013", size=8.6, fill=OCHRE, weight="600"))
+            el.append('  <line x1="{x:.1f}" y1="{y1:.1f}" x2="{x:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="1.0"/>'.format(
+                x=cx_gap, y1=lbl_y + 4, y2=sy(176), c=OCHRE
             ))
-            el.append(txt(bx_l, by_top - 15, "0 Sat rows", size=8.6, fill=OCHRE, weight="700"))
-            el.append(txt(bx_l, by_top - 5, "(155-179/yr)", size=8.2, fill=MUTED))
+            el.append('  <circle cx="{x:.1f}" cy="{y:.1f}" r="2.1" fill="{c}"/>'.format(
+                x=cx_gap, y=sy(176), c=OCHRE
+            ))
 
     return svg_wrap(W, H, el)
 
 
 def build_fig2_mobile(data_dir):
     counts = load_weekday_counts(data_dir)
-    W, H = 340, 632
+    W, H = 340, 642
     el = []
 
     # Compact 4-swatch key at top (2 rows for clean mobile readability)
@@ -328,11 +329,11 @@ def build_fig2_mobile(data_dir):
 
     day_order = [("Sun", NAVY), ("Mon", SLATE_DAYS[0]), ("Tue", SLATE_DAYS[1]), ("Wed", SLATE_DAYS[2]), ("Thu", SLATE_DAYS[3]), ("Fri", CRIMSON)]
     y_ticks = [0, 100, 200]
-    max_v = 260.0
+    max_v = 290.0
     px0, px1 = 34.0, 336.0
     panel_w = px1 - px0
-    panel_h = 114.0
-    starts = [88.0, 282.0, 476.0]
+    panel_h = 122.0
+    starts = [88.0, 286.0, 484.0]
 
     for (sym, title, note, years), top_y in zip(panels, starts):
         bot_y = top_y + panel_h
@@ -375,14 +376,15 @@ def build_fig2_mobile(data_dir):
                 el.append(txt(bx + bar_w / 2.0, bot_y + 17, str(yr), size=11.0, fill=MUTED, anchor="middle"))
 
         if sym == "2010.SR":
-            bx_l = px0 + 2
-            bx_r = px0 + 3 * step - 2
-            by_top = sy(204)
-            el.append('  <line x1="{x1:.1f}" y1="{y:.1f}" x2="{x2:.1f}" y2="{y:.1f}" stroke="{c}" stroke-width="1.1" stroke-dasharray="2.5,2"/>'.format(
-                x1=bx_l, x2=bx_r, y=by_top, c=OCHRE
+            cx_gap = px0 + 1.5 * step
+            lbl_y = sy(274)
+            el.append(txt(px0, lbl_y, "Saturdays absent before mid-2013", size=10.4, fill=OCHRE, weight="600"))
+            el.append('  <line x1="{x:.1f}" y1="{y1:.1f}" x2="{x:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="1.1"/>'.format(
+                x=cx_gap, y1=lbl_y + 4, y2=sy(178), c=OCHRE
             ))
-            el.append(txt(bx_l, by_top - 17, "0 Sat rows", size=10.2, fill=OCHRE, weight="700"))
-            el.append(txt(bx_l, by_top - 5, "(155-179/yr)", size=9.6, fill=MUTED))
+            el.append('  <circle cx="{x:.1f}" cy="{y:.1f}" r="2.4" fill="{c}"/>'.format(
+                x=cx_gap, y=sy(178), c=OCHRE
+            ))
 
     return svg_wrap(W, H, el)
 
@@ -533,9 +535,9 @@ def build_fig4_october(data_dir, mobile=False):
     wk = [b for b in oct_["weekly_1wk_short_window"] if b["bar_start_local"].startswith("2023-10-01")][0]
 
     if not mobile:
-        W, H = 680, 272
+        W, H = 680, 316
         x0, x1 = 48.0, 656.0
-        y0, y1 = 22.0, 224.0
+        y0, y1 = 22.0, 266.0
         ymin, ymax = 1690.0, 1925.0
         tick_size = 9.6
     else:
