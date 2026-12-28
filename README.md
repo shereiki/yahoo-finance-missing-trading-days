@@ -1,6 +1,6 @@
 # Yahoo Finance's daily history drops one trading day a week in Dubai, Israel and Saudi Arabia
 
-**Authors:** Sameer Hereiki and Aunit
+**Author:** Sameer Hereiki
 **Report date:** December 27, 2026
 **Report page:** [https://aunit.ai/research/yahoo-finance-missing-trading-days](https://aunit.ai/research/yahoo-finance-missing-trading-days)
 **Repository:** [https://github.com/shereiki/yahoo-finance-missing-trading-days](https://github.com/shereiki/yahoo-finance-missing-trading-days)
@@ -16,9 +16,41 @@ Yahoo Finance's daily history drops roughly one trading day out of every five ac
 - **Israel (TASE):** Moved from Sunday-Thursday to Monday-Friday on January 5, 2026. Yahoo's daily history applies Monday-Friday across all years, leaving zero Sunday prices before 2026 for Bank Leumi (`LUMI.TA`), Teva (`TEVA.TA`), and the TA-125 index (`^TA125.TA`), including Sunday, October 8, 2023 (the first trading day after the October 7 attacks).
 - **Saudi Arabia (Tadawul):** Moved from Saturday-Wednesday to Sunday-Thursday on June 29, 2013. Yahoo's daily history applies Sunday-Thursday across all years, leaving zero Saturday prices before mid-2013 for SABIC (`2010.SR`) and Al Rajhi Bank (`1120.SR`).
 
-Some of Yahoo's weekly (`1wk`) downloads still show the missing sessions, although what the weekly bars contain depends on the requested date range. Based on the full-history download from 2000 to December 2026, comparing Yahoo's weekly volume with the sum of its daily volumes by year shows gaps of 20% to 24% for Emaar from 2022 to 2026, 7% to 18% for Bank Leumi from 2008 to 2025, and 21% to 22% for SABIC in 2011 and 2012, while matching within roughly 1% during years when Yahoo's daily calendar matches the exchange (and staying close across the full span for Kuwait's `NBK.KW`, shown as a comparison series in Figure 3). For the TA-125 week of October 2 to 8, 2023, a short-window weekly download around that month returns a weekly bar closing at 1,734.55 (the Sunday close) with 211,618,600 shares, compared with 138,107,800 shares across the Monday-to-Thursday daily rows (a difference of 73,510,800 shares). A weekly download of the TA-125's full history from 2000 does not show that Sunday close for the same week, so this check depends on the shorter request.
+Some of Yahoo's weekly (`1wk`) downloads still show the missing sessions, although what the weekly bars contain depends on the requested date range. Based on the full-history download from 2000 to December 2026, comparing Yahoo's weekly volume with the sum of its daily volumes by year shows gaps of 20% to 24% for Emaar from 2022 to 2026, 7% to 18% for Bank Leumi from 2008 to 2025, and 21% to 22% for SABIC in 2011 and 2012, while matching within roughly 1% during years when Yahoo's daily calendar matches the exchange (and staying close across the full span for Kuwait's `NBK.KW`, shown as a comparison baseline in Figure 3). For the TA-125 week of October 2 to 8, 2023, a short-window weekly download around that month returns a weekly bar closing at 1,734.55 (the Sunday close) with 211,618,600 shares, compared with 138,107,800 shares across the Monday-to-Thursday daily rows (a difference of 73,510,800 shares). A weekly download of the TA-125's full history from 2000 does not show that Sunday close for the same week, so this check depends on the shorter request.
 
 All checks were confirmed again on December 27, 2026, and the gaps remained present. We cannot see Yahoo's systems, so the fixed-weekday filter explanation is an inference from the data, not a confirmed cause. Nothing we found suggests the gaps are deliberate.
+
+## Key figures
+
+### Figure 1: Trading-week calendar alignment (2005 to 2026)
+
+![Trading-week calendar alignment across Israel, Dubai and Saudi Arabia](figures/fig1_calendar_timeline.png)
+
+*In each market, Yahoo's daily series applies a single five-day calendar across all years, dropping every session on the weekday outside that fixed set.*
+
+### Dubai top 10 stocks: Official DFM vs. Yahoo Finance annualized volatility (2025-2026)
+
+![Dubai top 10 stocks annualized volatility comparison](figures/fig5_dubai_volatility.png)
+
+*Annualized standard deviation of daily log returns, Jan 2025 to Dec 10, 2026. Median difference across all 56 actively traded stocks: +9.2% (77% higher on Yahoo).*
+
+### Figure 2: Weekday presence of priced Yahoo daily rows by year (2008 to 2026)
+
+![Weekday presence of priced daily rows by year](figures/fig2_weekday_rows.png)
+
+*Each tile shows whether Yahoo Finance daily (1d) data contains priced sessions for that weekday and year. Crimson tiles mark scheduled exchange trading days where Yahoo returns 0 priced rows (Dubai 2026 includes 1 row for the single most recent Friday, Dec 25).*
+
+### Figure 3: Weekly vs. daily volume excess by year across four markets (2008 to 2026)
+
+![Weekly vs daily volume excess by year across four markets](figures/fig3_weekly_volume.png)
+
+*Annual percentage by which Yahoo weekly (1wk) volume exceeds the sum of daily (1d) volumes on a shared vertical scale (full-history 2000 to Dec 27, 2026 download). Saudi Arabia's 2013 bar (+6.8%) spans its June 29, 2013 switch; 2026 is a partial year through December 27 (Israel switched January 5, 2026). Kuwait (NBK.KW) serves as the aligned comparison baseline.*
+
+### Figure 4: TA-125 daily closes around Sunday, October 8, 2023
+
+![TA-125 around Sunday October 8, 2023](figures/fig4_october_2023.png)
+
+*Yahoo's daily series omits Sunday, October 8 entirely (while listing Friday, October 6 as an empty null row). The crimson diamond marks the 1,734.55 Sunday close preserved in Yahoo's short-window weekly bar covering October 2 to 8 (which also includes 73,510,800 Sunday shares absent from the daily rows).*
 
 ## What this means for users
 
@@ -29,7 +61,7 @@ The gaps pass silently into spreadsheets, Python libraries such as `yfinance`, a
 - `report/yahoo-finance-missing-trading-days.pdf`: the 5-page editorial report.
 - `scripts/`: Python 3.8+ standard-library scripts to download fresh Yahoo Finance chart data and reproduce every check.
 - `data/`: derived summary CSV and JSON files behind all numbers and figures (no raw Yahoo or exchange data; see `data/README.md`).
-- `figures/`: custom publication SVG and PNG figures matching the report numbering (`fig1_calendar_timeline`, `fig2_weekday_rows`, `fig3_weekly_volume`, `fig4_october_2023`) plus `build_charts.py` (standard library only).
+- `figures/`: publication-grade desktop and mobile SVG and 3x PNG figures matching the report (`fig1_calendar_timeline`, `fig2_weekday_rows`, `fig3_weekly_volume`, `fig4_october_2023`, `fig5_dubai_volatility`) plus `build_charts.py` (standard library only).
 
 ## How to reproduce
 
@@ -102,4 +134,4 @@ This report adds the 56-stock comparison against official Dubai Financial Market
 
 ## License
 
-Code in this repository is licensed under the MIT License (see `LICENSE`). Report text and derived summary tables are provided by Sameer Hereiki and Aunit.
+Code in this repository is licensed under the MIT License (see `LICENSE`). Report text and derived summary tables are by Sameer Hereiki.

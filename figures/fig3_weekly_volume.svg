@@ -1,99 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 294" width="680" height="294" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" role="img">
+  <title>Weekly vs daily volume excess by year across four markets</title>
   <style>
-    text { font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+    text { font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; }
   </style>
-  <line x1="36.0" y1="233.5" x2="566.0" y2="233.5" stroke="#7B808E" stroke-width="1.1"/>
-  <text x="29.0" y="237.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="end">0%</text>
-  <line x1="36.0" y1="167.2" x2="566.0" y2="167.2" stroke="#E6E3DC" stroke-width="0.8"/>
-  <text x="29.0" y="170.7" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="end">+10%</text>
-  <line x1="36.0" y1="100.9" x2="566.0" y2="100.9" stroke="#E6E3DC" stroke-width="0.8"/>
-  <text x="29.0" y="104.4" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="end">+20%</text>
-  <line x1="36.0" y1="34.6" x2="566.0" y2="34.6" stroke="#E6E3DC" stroke-width="0.8"/>
-  <text x="29.0" y="38.1" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="end">+30%</text>
-  <line x1="250.3" y1="28.0" x2="250.3" y2="260.0" stroke="#A66E1B" stroke-width="0.9" stroke-dasharray="2.5,2.5" opacity="0.7"/>
-  <text x="255.3" y="39.0" font-size="9.2" font-weight="600" fill="#A66E1B" text-anchor="start">Saudi switch</text>
-  <text x="255.3" y="50.0" font-size="8.8" font-weight="400" fill="#5A5F6D" text-anchor="start">Jun 2013</text>
-  <line x1="465.2" y1="28.0" x2="465.2" y2="260.0" stroke="#B5322A" stroke-width="0.9" stroke-dasharray="2.5,2.5" opacity="0.7"/>
-  <text x="460.2" y="39.0" font-size="9.2" font-weight="600" fill="#B5322A" text-anchor="end">Dubai switch</text>
-  <text x="460.2" y="50.0" font-size="8.8" font-weight="400" fill="#5A5F6D" text-anchor="end">Jan 2022</text>
-  <line x1="566.3" y1="28.0" x2="566.3" y2="260.0" stroke="#1D254F" stroke-width="0.9" stroke-dasharray="2.5,2.5" opacity="0.7"/>
-  <text x="561.3" y="39.0" font-size="9.2" font-weight="600" fill="#1D254F" text-anchor="end">Israel switch</text>
-  <text x="561.3" y="50.0" font-size="8.8" font-weight="400" fill="#5A5F6D" text-anchor="end">Jan 2026</text>
-  <path d="M36.0,233.5 L61.2,233.5 L86.5,213.9 L111.7,241.1 L137.0,222.4 L162.2,230.6 L187.4,228.5 L212.7,228.1 L237.9,235.0 L263.1,223.3 L288.4,233.5 L313.6,230.4 L338.9,233.5 L364.1,227.8 L389.3,230.4 L414.6,237.3 L439.8,233.5 L465.0,230.1 L490.3,233.5 L515.5,232.4 L540.8,233.4 L566.0,234.5" fill="none" stroke="#9A9EA8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
-  <path d="M162.2,198.3 L187.4,89.8 L212.7,93.0 L237.9,188.2 L263.1,232.6 L288.4,231.8 L313.6,229.8 L338.9,235.7 L364.1,229.6 L389.3,234.6 L414.6,235.3 L439.8,233.8 L465.0,232.4 L490.3,234.8 L515.5,227.1 L540.8,236.8 L566.0,236.6" fill="none" stroke="#A66E1B" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="162.2" cy="198.3" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="187.4" cy="89.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="212.7" cy="93.0" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="237.9" cy="188.2" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="263.1" cy="232.6" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="288.4" cy="231.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="313.6" cy="229.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="338.9" cy="235.7" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="364.1" cy="229.6" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="389.3" cy="234.6" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="414.6" cy="235.3" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="439.8" cy="233.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="465.0" cy="232.4" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="490.3" cy="234.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="515.5" cy="227.1" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="540.8" cy="236.8" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="566.0" cy="236.6" r="2.4" fill="#A66E1B" stroke="#FFFFFF" stroke-width="0.7"/>
-  <path d="M111.7,112.6 L137.0,111.7 L162.2,137.8 L187.4,117.0 L212.7,142.5 L237.9,152.4 L263.1,168.1 L288.4,164.0 L313.6,173.0 L338.9,166.4 L364.1,175.3 L389.3,189.3 L414.6,165.4 L439.8,175.9 L465.0,175.0 L490.3,165.2 L515.5,152.6 L540.8,178.5 L566.0,231.7" fill="none" stroke="#1D254F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="111.7" cy="112.6" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="137.0" cy="111.7" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="162.2" cy="137.8" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="187.4" cy="117.0" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="212.7" cy="142.5" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="237.9" cy="152.4" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="263.1" cy="168.1" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="288.4" cy="164.0" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="313.6" cy="173.0" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="338.9" cy="166.4" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="364.1" cy="175.3" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="389.3" cy="189.3" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="414.6" cy="165.4" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="439.8" cy="175.9" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="465.0" cy="175.0" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="490.3" cy="165.2" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="515.5" cy="152.6" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="540.8" cy="178.5" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="566.0" cy="231.7" r="2.4" fill="#1D254F" stroke="#FFFFFF" stroke-width="0.7"/>
-  <path d="M162.2,232.6 L187.4,231.4 L212.7,223.5 L237.9,235.9 L263.1,234.5 L288.4,226.0 L313.6,224.1 L338.9,231.4 L364.1,228.8 L389.3,234.4 L414.6,234.6 L439.8,233.9 L465.0,87.7 L490.3,102.2 L515.5,75.3 L540.8,78.8 L566.0,98.5" fill="none" stroke="#B5322A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="162.2" cy="232.6" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="187.4" cy="231.4" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="212.7" cy="223.5" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="237.9" cy="235.9" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="263.1" cy="234.5" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="288.4" cy="226.0" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="313.6" cy="224.1" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="338.9" cy="231.4" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="364.1" cy="228.8" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="389.3" cy="234.4" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="414.6" cy="234.6" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="439.8" cy="233.9" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="465.0" cy="87.7" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="490.3" cy="102.2" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="515.5" cy="75.3" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="540.8" cy="78.8" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <circle cx="566.0" cy="98.5" r="2.4" fill="#B5322A" stroke="#FFFFFF" stroke-width="0.7"/>
-  <text x="575.0" y="96.5" font-size="10.5" font-weight="700" fill="#B5322A" text-anchor="start">Dubai (Emaar)</text>
-  <text x="575.0" y="109.5" font-size="9.4" font-weight="500" fill="#B5322A" text-anchor="start">+20.4% in 2026</text>
-  <text x="318.7" y="158.0" font-size="10.2" font-weight="700" fill="#1D254F" text-anchor="middle">Israel (Bank Leumi)</text>
-  <text x="575.0" y="229.7" font-size="10.0" font-weight="600" fill="#1D254F" text-anchor="start">Israel (Leumi)</text>
-  <text x="575.0" y="241.7" font-size="9.2" font-weight="400" fill="#5A5F6D" text-anchor="start">+0.3% in 2026</text>
-  <text x="177.3" y="76.8" font-size="10.2" font-weight="700" fill="#A66E1B" text-anchor="middle">Saudi Arabia (SABIC)</text>
-  <text x="177.3" y="87.8" font-size="9.0" font-weight="400" fill="#A66E1B" text-anchor="middle">+21.7% in 2011</text>
-  <text x="41.0" y="204.3" font-size="9.4" font-weight="500" fill="#8A8F9D" text-anchor="start">Kuwait (NBK, baseline)</text>
-  <text x="61.2" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2006</text>
-  <text x="111.7" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2008</text>
-  <text x="162.2" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2010</text>
-  <text x="212.7" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2012</text>
-  <text x="263.1" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2014</text>
-  <text x="313.6" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2016</text>
-  <text x="364.1" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2018</text>
-  <text x="414.6" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2020</text>
-  <text x="465.0" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2022</text>
-  <text x="515.5" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2024</text>
-  <text x="566.0" y="277.0" font-size="9.8" font-weight="400" fill="#5A5F6D" text-anchor="middle">2026</text>
+  <rect x="0" y="6.0" width="11" height="9" rx="1" fill="#B8292F"/>
+  <text x="16.0" y="14.0" font-size="11.0" font-weight="700" fill="#B8292F" text-anchor="start">Calendar mismatch year</text>
+  <rect x="168" y="6.0" width="11" height="9" rx="1" fill="#DF7B76" stroke="#B8292F" stroke-width="0.9"/>
+  <text x="184.0" y="14.0" font-size="11.0" font-weight="500" fill="#262B38" text-anchor="start">Mid-year switch (Saudi 2013)</text>
+  <rect x="366" y="6.0" width="11" height="9" rx="1" fill="#7C8EA6"/>
+  <text x="382.0" y="14.0" font-size="11.0" font-weight="500" fill="#525866" text-anchor="start">Aligned calendar year</text>
+  <line x1="0" y1="25" x2="760" y2="25" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="0.0" y="49.0" font-size="13.0" font-weight="700" fill="#11131A" text-anchor="start">Dubai: Emaar (EMAAR.AE)</text>
+  <text x="0.0" y="65.0" font-size="10.8" font-weight="500" fill="#B8292F" text-anchor="start">Switched Jan 2022; missing Fridays since</text>
+  <rect x="271.6" y="76.0" width="83.4" height="114.0" fill="#FDF1F0"/>
+  <line x1="38.0" y1="181.0" x2="355.0" y2="181.0" stroke="#484E5C" stroke-width="1.1"/>
+  <text x="31.0" y="184.8" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">0%</text>
+  <line x1="38.0" y1="144.8" x2="355.0" y2="144.8" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="31.0" y="148.6" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+10%</text>
+  <line x1="38.0" y1="108.6" x2="355.0" y2="108.6" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="31.0" y="112.4" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+20%</text>
+  <rect x="73.7" y="180.4" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="90.4" y="179.8" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="107.1" y="175.5" width="12.0" height="5.5" fill="#7C8EA6"/>
+  <rect x="123.8" y="181.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="140.4" y="181.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="157.1" y="176.9" width="12.0" height="4.1" fill="#7C8EA6"/>
+  <rect x="173.8" y="175.8" width="12.0" height="5.1" fill="#7C8EA6"/>
+  <rect x="190.5" y="179.8" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="207.2" y="178.4" width="12.0" height="2.5" fill="#7C8EA6"/>
+  <rect x="223.9" y="181.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="240.5" y="181.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="257.2" y="181.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="273.9" y="101.4" width="12.0" height="79.6" fill="#B8292F"/>
+  <rect x="290.6" y="109.3" width="12.0" height="71.7" fill="#B8292F"/>
+  <rect x="307.3" y="94.6" width="12.0" height="86.4" fill="#B8292F"/>
+  <rect x="324.0" y="96.5" width="12.0" height="84.5" fill="#B8292F"/>
+  <rect x="340.7" y="107.2" width="12.0" height="73.7" fill="#B8292F"/>
+  <line x1="271.6" y1="76.0" x2="271.6" y2="190.0" stroke="#11131A" stroke-width="1.2" stroke-dasharray="3,2.5"/>
+  <text x="265.6" y="89.0" font-size="10.5" font-weight="700" fill="#11131A" text-anchor="end">Jan 2022 switch</text>
+  <text x="313.3" y="90.5" font-size="10.6" font-weight="600" fill="#B8292F" text-anchor="middle">+20% to +24%</text>
+  <text x="158.1" y="158.5" font-size="10.4" font-weight="500" fill="#525866" text-anchor="middle">Aligned: within 1.5%</text>
+  <text x="46.3" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2008</text>
+  <text x="96.4" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2011</text>
+  <text x="146.4" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2014</text>
+  <text x="196.5" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2017</text>
+  <text x="246.6" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2020</text>
+  <text x="296.6" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2023</text>
+  <text x="361.0" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="end">2026*</text>
+  <text x="389.0" y="49.0" font-size="13.0" font-weight="700" fill="#11131A" text-anchor="start">Israel: Bank Leumi (LUMI.TA)</text>
+  <text x="389.0" y="65.0" font-size="10.8" font-weight="500" fill="#B8292F" text-anchor="start">Switched Jan 2026; missing Sundays before</text>
+  <rect x="427.0" y="76.0" width="300.3" height="114.0" fill="#FDF1F0"/>
+  <line x1="427.0" y1="181.0" x2="744.0" y2="181.0" stroke="#484E5C" stroke-width="1.1"/>
+  <text x="420.0" y="184.8" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">0%</text>
+  <line x1="427.0" y1="144.8" x2="744.0" y2="144.8" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="420.0" y="148.6" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+10%</text>
+  <line x1="427.0" y1="108.6" x2="744.0" y2="108.6" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="420.0" y="112.4" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+20%</text>
+  <rect x="429.3" y="115.0" width="12.0" height="66.0" fill="#B8292F"/>
+  <rect x="446.0" y="114.5" width="12.0" height="66.5" fill="#B8292F"/>
+  <rect x="462.7" y="128.7" width="12.0" height="52.3" fill="#B8292F"/>
+  <rect x="479.4" y="117.3" width="12.0" height="63.6" fill="#B8292F"/>
+  <rect x="496.1" y="131.3" width="12.0" height="49.7" fill="#B8292F"/>
+  <rect x="512.8" y="136.7" width="12.0" height="44.3" fill="#B8292F"/>
+  <rect x="529.4" y="145.2" width="12.0" height="35.7" fill="#B8292F"/>
+  <rect x="546.1" y="143.0" width="12.0" height="37.9" fill="#B8292F"/>
+  <rect x="562.8" y="147.9" width="12.0" height="33.0" fill="#B8292F"/>
+  <rect x="579.5" y="144.3" width="12.0" height="36.6" fill="#B8292F"/>
+  <rect x="596.2" y="149.2" width="12.0" height="31.8" fill="#B8292F"/>
+  <rect x="612.9" y="156.8" width="12.0" height="24.1" fill="#B8292F"/>
+  <rect x="629.5" y="143.8" width="12.0" height="37.2" fill="#B8292F"/>
+  <rect x="646.2" y="149.5" width="12.0" height="31.4" fill="#B8292F"/>
+  <rect x="662.9" y="149.0" width="12.0" height="32.0" fill="#B8292F"/>
+  <rect x="679.6" y="143.7" width="12.0" height="37.3" fill="#B8292F"/>
+  <rect x="696.3" y="136.8" width="12.0" height="44.2" fill="#B8292F"/>
+  <rect x="713.0" y="150.9" width="12.0" height="30.0" fill="#B8292F"/>
+  <rect x="729.7" y="180.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <line x1="727.3" y1="76.0" x2="727.3" y2="190.0" stroke="#11131A" stroke-width="1.2" stroke-dasharray="3,2.5"/>
+  <text x="717.3" y="89.0" font-size="10.5" font-weight="700" fill="#11131A" text-anchor="end">Jan 2026 switch</text>
+  <text x="520.4" y="94.8" font-size="10.6" font-weight="600" fill="#B8292F" text-anchor="middle">+7% to +18% (2008-25)</text>
+  <text x="717.3" y="103.0" font-size="10.4" font-weight="700" fill="#11131A" text-anchor="end">2026*: +0.3%</text>
+  <text x="435.3" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2008</text>
+  <text x="485.4" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2011</text>
+  <text x="535.4" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2014</text>
+  <text x="585.5" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2017</text>
+  <text x="635.6" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2020</text>
+  <text x="685.6" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2023</text>
+  <text x="750.0" y="206.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="end">2026*</text>
+  <text x="0.0" y="227.0" font-size="13.0" font-weight="700" fill="#11131A" text-anchor="start">Saudi Arabia: SABIC (2010.SR)</text>
+  <text x="0.0" y="243.0" font-size="10.8" font-weight="500" fill="#B8292F" text-anchor="start">Switched Jun 2013; missing Saturdays before</text>
+  <rect x="71.4" y="254.0" width="58.4" height="114.0" fill="#FDF1F0"/>
+  <line x1="38.0" y1="359.0" x2="355.0" y2="359.0" stroke="#484E5C" stroke-width="1.1"/>
+  <text x="31.0" y="362.8" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">0%</text>
+  <line x1="38.0" y1="322.8" x2="355.0" y2="322.8" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="31.0" y="326.6" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+10%</text>
+  <line x1="38.0" y1="286.6" x2="355.0" y2="286.6" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="31.0" y="290.4" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+20%</text>
+  <rect x="73.7" y="339.7" width="12.0" height="19.2" fill="#B8292F"/>
+  <rect x="90.4" y="280.5" width="12.0" height="78.4" fill="#B8292F"/>
+  <rect x="107.1" y="282.3" width="12.0" height="76.7" fill="#B8292F"/>
+  <rect x="123.8" y="334.2" width="12.0" height="24.7" fill="#DF7B76" stroke="#B8292F" stroke-width="1.0"/>
+  <rect x="140.4" y="358.5" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="157.1" y="358.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="173.8" y="356.9" width="12.0" height="2.0" fill="#7C8EA6"/>
+  <rect x="190.5" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="207.2" y="356.8" width="12.0" height="2.1" fill="#7C8EA6"/>
+  <rect x="223.9" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="240.5" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="257.2" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="273.9" y="358.4" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="290.6" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="307.3" y="355.5" width="12.0" height="3.5" fill="#7C8EA6"/>
+  <rect x="324.0" y="359.0" width="12.0" height="1.8" fill="#7C8EA6"/>
+  <rect x="340.7" y="359.0" width="12.0" height="1.7" fill="#7C8EA6"/>
+  <line x1="129.8" y1="254.0" x2="129.8" y2="368.0" stroke="#11131A" stroke-width="1.2" stroke-dasharray="3,2.5"/>
+  <text x="135.8" y="267.0" font-size="10.5" font-weight="700" fill="#11131A" text-anchor="start">Jun 2013 switch</text>
+  <text x="139.8" y="314.8" font-size="10.6" font-weight="600" fill="#B8292F" text-anchor="start">2013: +6.8%</text>
+  <text x="246.6" y="336.5" font-size="10.4" font-weight="500" fill="#525866" text-anchor="middle">Aligned: within 1%</text>
+  <text x="46.3" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2008</text>
+  <text x="96.4" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2011</text>
+  <text x="146.4" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2014</text>
+  <text x="196.5" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2017</text>
+  <text x="246.6" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2020</text>
+  <text x="296.6" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2023</text>
+  <text x="361.0" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="end">2026*</text>
+  <text x="389.0" y="227.0" font-size="13.0" font-weight="700" fill="#11131A" text-anchor="start">Kuwait: NBK (NBK.KW)</text>
+  <text x="389.0" y="243.0" font-size="10.8" font-weight="500" fill="#525866" text-anchor="start">Comparison baseline: calendar aligned throughout</text>
+  <line x1="427.0" y1="359.0" x2="744.0" y2="359.0" stroke="#484E5C" stroke-width="1.1"/>
+  <text x="420.0" y="362.8" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">0%</text>
+  <line x1="427.0" y1="322.8" x2="744.0" y2="322.8" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="420.0" y="326.6" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+10%</text>
+  <line x1="427.0" y1="286.6" x2="744.0" y2="286.6" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="420.0" y="290.4" font-size="10.8" font-weight="400" fill="#525866" text-anchor="end">+20%</text>
+  <rect x="429.3" y="359.0" width="12.0" height="4.2" fill="#7C8EA6"/>
+  <rect x="446.0" y="352.9" width="12.0" height="6.0" fill="#7C8EA6"/>
+  <rect x="462.7" y="357.4" width="12.0" height="1.6" fill="#7C8EA6"/>
+  <rect x="479.4" y="356.2" width="12.0" height="2.7" fill="#7C8EA6"/>
+  <rect x="496.1" y="356.0" width="12.0" height="2.9" fill="#7C8EA6"/>
+  <rect x="512.8" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="529.4" y="353.4" width="12.0" height="5.6" fill="#7C8EA6"/>
+  <rect x="546.1" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="562.8" y="357.3" width="12.0" height="1.7" fill="#7C8EA6"/>
+  <rect x="579.5" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="596.2" y="355.8" width="12.0" height="3.1" fill="#7C8EA6"/>
+  <rect x="612.9" y="357.3" width="12.0" height="1.7" fill="#7C8EA6"/>
+  <rect x="629.5" y="359.0" width="12.0" height="2.1" fill="#7C8EA6"/>
+  <rect x="646.2" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="662.9" y="357.1" width="12.0" height="1.8" fill="#7C8EA6"/>
+  <rect x="679.6" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="696.3" y="358.3" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="713.0" y="358.9" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <rect x="729.7" y="359.0" width="12.0" height="1.4" fill="#7C8EA6"/>
+  <text x="585.5" y="321.0" font-size="10.6" font-weight="600" fill="#525866" text-anchor="middle">Weekly and daily match closely across all years</text>
+  <text x="435.3" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2008</text>
+  <text x="485.4" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2011</text>
+  <text x="535.4" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2014</text>
+  <text x="585.5" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2017</text>
+  <text x="635.6" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2020</text>
+  <text x="685.6" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="middle">2023</text>
+  <text x="750.0" y="384.0" font-size="10.6" font-weight="400" fill="#525866" text-anchor="end">2026*</text>
+  <text x="0.0" y="406.0" font-size="10.5" font-weight="400" fill="#6E7483" text-anchor="start">*2026 is a partial year through Dec 27 (Israel switched Jan 5, 2026). Dubai and Saudi Arabia Yahoo series start in 2010.</text>
 </svg>

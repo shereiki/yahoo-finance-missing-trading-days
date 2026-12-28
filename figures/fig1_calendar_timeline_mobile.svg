@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 466" width="340" height="466" role="img">
+  <title>Trading week calendar alignment, 2005 to 2026 (mobile)</title>
+  <style>
+    text { font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="0" y="6.0" width="11" height="9" rx="1" fill="#4F6B94"/>
+  <text x="16.0" y="14.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Exchange (prior)</text>
+  <rect x="132" y="6.0" width="11" height="9" rx="1" fill="#1C2C54"/>
+  <text x="148.0" y="14.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Exchange (new)</text>
+  <rect x="0" y="26.0" width="11" height="9" rx="1" fill="#E4E8F0" stroke="#BCC6D6" stroke-width="0.9"/>
+  <text x="16.0" y="34.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Yahoo matches</text>
+  <rect x="132" y="26.0" width="11" height="9" rx="1" fill="#B8292F"/>
+  <text x="148.0" y="34.0" font-size="11.5" font-weight="600" fill="#B8292F" text-anchor="start">Yahoo drops 1 day/wk</text>
+  <line x1="0" y1="45" x2="340" y2="45" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="0.0" y="68.0" font-size="13.5" font-weight="700" fill="#11131A" text-anchor="start">Israel (TASE)</text>
+  <text x="340.0" y="68.0" font-size="11.5" font-weight="600" fill="#525866" text-anchor="end">Switched Jan 2026</text>
+  <text x="0.0" y="85.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Exchange: Sun-Thu to Mon-Fri | Yahoo: Mon-Fri</text>
+  <line x1="62.0" y1="94.0" x2="62.0" y2="144.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="124.3" y1="94.0" x2="124.3" y2="144.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="186.6" y1="94.0" x2="186.6" y2="144.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="248.8" y1="94.0" x2="248.8" y2="144.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="323.6" y1="94.0" x2="323.6" y2="144.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <text x="56.0" y="110.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="end">Exchange</text>
+  <text x="56.0" y="135.0" font-size="11.5" font-weight="600" fill="#11131A" text-anchor="end">Yahoo</text>
+  <rect x="62.0" y="96.0" width="261.7" height="20.0" fill="#4F6B94"/>
+  <rect x="323.7" y="96.0" width="12.3" height="20.0" fill="#1C2C54"/>
+  <text x="192.9" y="110.0" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sun to Thu</text>
+  <rect x="62.0" y="120.0" width="261.7" height="22.0" fill="#B8292F"/>
+  <rect x="323.7" y="120.0" width="12.3" height="22.0" fill="#E4E8F0" stroke="#BCC6D6" stroke-width="0.8"/>
+  <text x="192.9" y="135.0" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Missing Sundays</text>
+  <line x1="323.7" y1="93.0" x2="323.7" y2="145.0" stroke="#11131A" stroke-width="1.6"/>
+  <text x="62.0" y="160.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="start">2005</text>
+  <text x="186.6" y="160.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="middle">2015</text>
+  <text x="336.0" y="160.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="end">2026</text>
+  <line x1="0" y1="182.0" x2="340" y2="182.0" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="0.0" y="200.0" font-size="13.5" font-weight="700" fill="#11131A" text-anchor="start">Dubai (DFM)</text>
+  <text x="340.0" y="200.0" font-size="11.5" font-weight="600" fill="#525866" text-anchor="end">Switched Jan 2022</text>
+  <text x="0.0" y="217.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Exchange: Sun-Thu to Mon-Fri | Yahoo: Sun-Thu</text>
+  <line x1="62.0" y1="226.0" x2="62.0" y2="276.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="124.3" y1="226.0" x2="124.3" y2="276.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="186.6" y1="226.0" x2="186.6" y2="276.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="248.8" y1="226.0" x2="248.8" y2="276.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="323.6" y1="226.0" x2="323.6" y2="276.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <text x="56.0" y="242.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="end">Exchange</text>
+  <text x="56.0" y="267.0" font-size="11.5" font-weight="600" fill="#11131A" text-anchor="end">Yahoo</text>
+  <rect x="62.0" y="228.0" width="211.8" height="20.0" fill="#4F6B94"/>
+  <rect x="273.8" y="228.0" width="62.2" height="20.0" fill="#1C2C54"/>
+  <text x="167.9" y="242.0" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sun to Thu</text>
+  <text x="304.9" y="242.0" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Mon-Fri</text>
+  <rect x="62.0" y="252.0" width="211.8" height="22.0" fill="#E4E8F0" stroke="#BCC6D6" stroke-width="0.8"/>
+  <rect x="273.8" y="252.0" width="62.2" height="22.0" fill="#B8292F"/>
+  <text x="167.9" y="267.0" font-size="11.5" font-weight="500" fill="#262B38" text-anchor="middle">Matches exchange</text>
+  <text x="304.9" y="267.0" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">No Fri</text>
+  <line x1="273.8" y1="225.0" x2="273.8" y2="277.0" stroke="#11131A" stroke-width="1.6"/>
+  <text x="62.0" y="292.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="start">2005</text>
+  <text x="186.6" y="292.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="middle">2015</text>
+  <text x="336.0" y="292.0" font-size="11.5" font-weight="400" fill="#6E7483" text-anchor="end">2026</text>
+  <line x1="0" y1="314.0" x2="340" y2="314.0" stroke="#E3E0D8" stroke-width="0.8"/>
+  <text x="0.0" y="332.0" font-size="13.5" font-weight="700" fill="#11131A" text-anchor="start">Saudi Arabia (Tadawul)</text>
+  <text x="340.0" y="332.0" font-size="11.5" font-weight="600" fill="#525866" text-anchor="end">Switched Jun 2013</text>
+  <text x="0.0" y="349.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="start">Exchange: Sat-Wed to Sun-Thu | Yahoo: Sun-Thu</text>
+  <line x1="62.0" y1="358.0" x2="62.0" y2="408.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="124.3" y1="358.0" x2="124.3" y2="408.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="186.6" y1="358.0" x2="186.6" y2="408.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="248.8" y1="358.0" x2="248.8" y2="408.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <line x1="323.6" y1="358.0" x2="323.6" y2="408.0" stroke="#E3E0D8" stroke-width="0.7"/>
+  <text x="56.0" y="374.0" font-size="11.5" font-weight="500" fill="#525866" text-anchor="end">Exchange</text>
+  <text x="56.0" y="399.0" font-size="11.5" font-weight="600" fill="#11131A" text-anchor="end">Yahoo</text>
+  <rect x="62.0" y="360.0" width="105.8" height="20.0" fill="#4F6B94"/>
+  <rect x="167.8" y="360.0" width="168.2" height="20.0" fill="#1C2C54"/>
+  <text x="114.9" y="374.0" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sat-Wed</text>
+  <text x="251.9" y="374.0" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sun to Thu</text>
+  <rect x="62.0" y="384.0" width="105.8" height="22.0" fill="#B8292F"/>
+  <rect x="167.8" y="384.0" width="168.2" height="22.0" fill="#E4E8F0" stroke="#BCC6D6" stroke-width="0.8"/>
+  <text x="114.9" y="399.0" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Missing Sat</text>
+  <text x="251.9" y="399.0" font-size="11.5" font-weight="500" fill="#262B38" text-anchor="middle">Matches exchange</text>
+  <line x1="167.8" y1="357.0" x2="167.8" y2="409.0" stroke="#11131A" stroke-width="1.6"/>
+  <line x1="62.0" y1="412.0" x2="336.0" y2="412.0" stroke="#484E5C" stroke-width="1.0"/>
+  <text x="62.0" y="429.0" font-size="11.5" font-weight="400" fill="#525866" text-anchor="start">2005</text>
+  <text x="124.3" y="429.0" font-size="11.5" font-weight="400" fill="#525866" text-anchor="middle">2010</text>
+  <text x="186.6" y="429.0" font-size="11.5" font-weight="400" fill="#525866" text-anchor="middle">2015</text>
+  <text x="248.8" y="429.0" font-size="11.5" font-weight="400" fill="#525866" text-anchor="middle">2020</text>
+  <text x="336.0" y="429.0" font-size="11.5" font-weight="400" fill="#525866" text-anchor="end">2026</text>
+</svg>
